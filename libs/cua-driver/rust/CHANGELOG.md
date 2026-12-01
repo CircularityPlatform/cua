@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.71.2](https://github.com/trycua/cua/compare/cua-driver-rs-v0.71.1...cua-driver-rs-v0.71.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **cua-driver:** deliver deep CDP replies instead of timing out ([#8340](https://github.com/trycua/cua/issues/8340)) ([a7c3046](https://github.com/trycua/cua/commit/a7c30462ce72c2aed0ebbea2524a89f96fca133d))
+
 ## [0.71.1](https://github.com/trycua/cua/compare/cua-driver-rs-v0.71.0...cua-driver-rs-v0.71.1) (2026-12-01)
 
 
